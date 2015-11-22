@@ -1,6 +1,6 @@
 ## Welcome to the dwv-dcm4chee-web wiki!
 
-This page is a rough list of notes taken during the creation of this connector...
+This page is a _rough_ list of notes taken during the creation of this connector...
 
 ***
 
