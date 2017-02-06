@@ -8,7 +8,12 @@ dcm4chee tested version: [2.17.1-mysql](http://sourceforge.net/projects/dcm4che/
 
 ***
 
-Add DWV to dcm4chee-web: put a `dwv.war` in the dcm4chee deploy folder `server\default\deploy`. To create the war file from the sources type `jar -cvf dwv.war *` at the root of the dwv repository. You can then access then it from [http://localhost:8080/dwv/viewers/mobile](http://localhost:8080/dwv/viewers/mobile), [http://localhost:8080/dwv/viewers/static](http://localhost:8080/dwv/viewers/static) or [http://localhost:8080/dwv/viewers/simple](http://localhost:8080/dwv/viewers/simple).
+Add DWV to dcm4chee-web: put a `dwv.war` in the dcm4chee deploy folder `server\default\deploy`. To create the war file from the sources type `jar -cvf dwv.war *` at the root of the dwv repository. 
+
+You can then access then it from 
+ * [http://localhost:8080/dwv/viewers/mobile](http://localhost:8080/dwv/viewers/mobile), 
+ * [http://localhost:8080/dwv/viewers/static](http://localhost:8080/dwv/viewers/static) or 
+ * [http://localhost:8080/dwv/viewers/simple](http://localhost:8080/dwv/viewers/simple).
 
 ***
 
