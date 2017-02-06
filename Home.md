@@ -4,8 +4,11 @@ This page is a _rough_ list of notes taken during the creation of this connector
 
 ***
 
-dcm4chee tested version: 
- * [2.17.1-mysql](http://sourceforge.net/projects/dcm4che/files/dcm4chee/2.17.1/dcm4chee-2.17.1-mysql.zip/download) and [2.18.1-mysql](http://sourceforge.net/projects/dcm4che/files/dcm4chee/2.18.1/dcm4chee-2.18.1-mysql.zip/download)  with [JBOSS 4.2.3.GA](http://sourceforge.net/projects/jboss/files/JBoss/JBoss-4.2.3.GA/jboss-4.2.3.GA.zip/download)  (jdk 1.7, see the installation [manual](http://www.dcm4che.org/confluence/display/ee2/Installation)). 
+v0.2.0 works with: 
+ * [2.17.1-mysql](http://sourceforge.net/projects/dcm4che/files/dcm4chee/2.17.1/dcm4chee-2.17.1-mysql.zip/download) and [2.18.1-mysql](http://sourceforge.net/projects/dcm4che/files/dcm4chee/2.18.1/dcm4chee-2.18.1-mysql.zip/download) (see the installation [manual](http://www.dcm4che.org/confluence/display/ee2/Installation))
+ * [JBOSS 4.2.3.GA](http://sourceforge.net/projects/jboss/files/JBoss/JBoss-4.2.3.GA/jboss-4.2.3.GA.zip/download)
+ * JDK 1.7
+ * [weasis-pacs-connector](https://github.com/nroduit/weasis-pacs-connector) [4.0.0](https://sourceforge.net/projects/dcm4che/files/Weasis/weasis-pacs-connector/4.0.0/weasis-pacs-connector.war/download)
 
 ***
 
