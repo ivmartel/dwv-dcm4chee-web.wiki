@@ -29,4 +29,6 @@ Dcm4chee installation details:
     * Mysql provides a bundle including a server: [MySQL Community Server](http://www.mysql.com/downloads/mysql/)
     * to launch the PACS: start the MySQL56 service and then run the `run.bat` of the `bin` folder, you can then access the web interface at [http://localhost:8080/dcm4chee-web3](http://localhost:8080/dcm4chee-web3).
 
-_Note_: to add data to the dcm4chee database, use (for example) `dcmsnd DCM4CHEE@localhost:11112 data`. The command is part of the [dcm4che2](http://sourceforge.net/projects/dcm4che/files/dcm4che2/) toolkit.
+***
+
+To add data to the dcm4chee database, use (for example) `dcmsnd DCM4CHEE@localhost:11112 data`. The command is part of the [dcm4che2](http://sourceforge.net/projects/dcm4che/files/dcm4che2/) toolkit.
