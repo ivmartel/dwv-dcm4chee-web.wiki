@@ -9,7 +9,7 @@ For some original archive, see this [thread](https://groups.google.com/forum/?hl
 `dwv-dcm4chee-web` [v0.2.0](https://github.com/ivmartel/dwv-dcm4chee-web/releases/download/v0.2.0/dwv-dcm4chee-web.jar) works with: 
  * dcm4chee [2.17.1-mysql](http://sourceforge.net/projects/dcm4che/files/dcm4chee/2.17.1/dcm4chee-2.17.1-mysql.zip/download) and [2.18.1-mysql](http://sourceforge.net/projects/dcm4che/files/dcm4chee/2.18.1/dcm4chee-2.18.1-mysql.zip/download) (see the installation [manual](http://www.dcm4che.org/confluence/display/ee2/Installation)). These versions need JBOSS [4.2.3.GA](http://sourceforge.net/projects/jboss/files/JBoss/JBoss-4.2.3.GA/jboss-4.2.3.GA.zip/download) and the Java JDK [1.7](http://www.oracle.com/technetwork/java/javase/downloads/java-archive-downloads-javase7-521261.html) (now in the archives)
  * weasis-pacs-connector [4.0.0](https://sourceforge.net/projects/dcm4che/files/Weasis/weasis-pacs-connector/4.0.0/weasis-pacs-connector.war/download) to [5.0.1](https://sourceforge.net/projects/dcm4che/files/Weasis/weasis-pacs-connector/5.0.1/weasis-pacs-connector.war/download)
- * dwv `war` version [0.13](http://ivmartel.github.io/dwv-dcm4chee-web/distrib/dwv-0.13.0.war), [0.17](http://ivmartel.github.io/dwv-dcm4chee-web/distrib/dwv-0.17.0.war), [0.19](http://ivmartel.github.io/dwv-dcm4chee-web/distrib/dwv-0.19.2.war) and [0.20](http://ivmartel.github.io/dwv-dcm4chee-web/distrib/dwv-0.20.0.war)
+ * dwv `war` version [0.13](http://ivmartel.github.io/dwv-dcm4chee-web/distrib/dwv-0.13.0.war), [0.17](http://ivmartel.github.io/dwv-dcm4chee-web/distrib/dwv-0.17.0.war), [0.19](http://ivmartel.github.io/dwv-dcm4chee-web/distrib/dwv-0.19.2.war) and [0.20](http://ivmartel.github.io/dwv-dcm4chee-web/distrib/dwv-0.20.1.war)
 
 ## Build
 
